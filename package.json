@@ -1,0 +1,13 @@
+{
+  "name": "stageaccess",
+  "version": "1.0.0",
+  "description": "Accessible venue planning tool for ADAPT Theatre Group",
+  "scripts": {
+    "dev": "npx serve public -p 3000",
+    "build": "echo 'Static site — no build step needed'",
+    "deploy": "npx vercel --prod"
+  },
+  "keywords": ["accessibility", "theatre", "wheelchair", "venue-planning"],
+  "author": "Q",
+  "license": "MIT"
+}
